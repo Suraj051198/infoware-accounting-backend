@@ -1,6 +1,51 @@
 # Aviator Real-Time Game
 
 A full-stack real-time Aviator game implementation with authenticated gameplay, provably fair crash generation, and MongoDB-backed persistence.
+## 📄 Project: Redmi File Made Project
+
+---
+
+## 🔹 1. Login Page
+
+<img width="723" height="597" alt="image" src="https://github.com/user-attachments/assets/6ff7025b-a15e-4540-a4e3-eab5fe5573a7" />
+
+### Description
+This page allows the user to log in by entering a username and password to access the system.
+
+---
+
+## 🔹 2. Project UI
+
+<img width="1256" height="790" alt="image" src="https://github.com/user-attachments/assets/0ec99c36-1466-4b1a-9104-56f35d5377c0" />
+
+
+### Description
+This section shows the main user interface of the project where users can access features and navigate the system.
+
+---
+
+## 🔹 3. Aviator – Flying State
+
+<img width="1290" height="770" alt="image" src="https://github.com/user-attachments/assets/5bc2deef-92da-452c-9aec-de01388ca430" />
+
+
+### Description
+In this stage, the Aviator game is running and "Vimal" is flying while the multiplier is increasing.
+
+---
+
+## 🔹 4. Aviator – Crash State
+
+
+
+### Description
+In this stage, the Aviator crashes and the balance is deducted from the user's wallet.
+
+<img width="1304" height="770" alt="image" src="https://github.com/user-attachments/assets/b2d37b11-fcad-44e7-bcb8-09f34b25202f" />
+
+
+
+
 
 ## Tech Stack
 
